@@ -1,0 +1,11 @@
+{
+  "name": "refund-approval",
+  "version": "1.0.0",
+  "description": "Refund approval decisions for support tooling",
+  "main": "src/refund-approval.js",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
