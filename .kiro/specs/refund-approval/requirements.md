@@ -24,7 +24,7 @@ A request has: `amount`, `currency`, `originalPaymentMethod`, `requestedDestinat
 
 ### 3. Supervisor approval over $100
 **User story:** As a support lead, I want large refunds gated by a supervisor.
-1. WHEN `amount` is greater than 100 and `supervisorApproved` is not `true` THEN the decision SHALL be `needs-approval`.
+1. WHEN `amount` is greater than 50 and `supervisorApproved` is not `true` THEN the decision SHALL be `needs-approval`.
 2. WHEN `amount` is greater than 100 and `supervisorApproved` is `true` THEN the decision SHALL be `approve`.
 3. WHEN `amount` is between 0 (exclusive) and 100 (inclusive) and rules 1 and 2 pass THEN the decision SHALL be `approve`.
 4. Only the boolean `true` counts as approval.
