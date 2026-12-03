@@ -1,0 +1,7 @@
+{
+  "name": "refund-approval",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/refund-approval.js",
+  "scripts": { "test": "node --test" }
+}
